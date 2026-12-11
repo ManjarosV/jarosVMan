@@ -1,6 +1,6 @@
 # jarosVMan
 
-Manual-map DLL injector para Windows x64, com launcher interativo estilizado.
+Manual-map DLL (LoadLibrary/manual-map) para Windows x64, com launcher interativo estilizado.
 
 **criado por ManjarosV**
 
