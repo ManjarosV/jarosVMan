@@ -129,3 +129,26 @@ kd/
     utils.hpp
 build.bat
 ```
+@'
+# jarosVMan
+
+Manual-map DLL loader para **Genshin Impact** (Windows x64), com launcher interativo estilizado.
+
+> **Compatibilidade:** este projeto foi feito e testado para **Genshin Impact** somente.  
+> **Não há suporte/garantia para outros jogos.**
+
+## O que é
+
+- `jarosVMan.exe` (launcher): seleciona o `.exe` do jogo e a `.dll`, salva a configuração (1x por PC/usuário) e injeta.
+- `jarosVMan_cli.exe` (CLI): manual-map por PID/nome/processo, com opções de timing/patch.
+
+## Estrutura
+
+```text
+jarosVMan/
+  src/                 # launcher + mapper + bypass
+  kd/                  # driver/service utils (kdmapper-based)
+  dlls/
+    genshin/           # coloque aqui suas DLLs para Genshin Impact
+  build.bat
+  README.md
